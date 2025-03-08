@@ -1,90 +1,71 @@
-In this we have made 2 different portals admin portal and user portal, 
+# Healthcare Appointment & Blood Donation Platform
 
-Through Admin portal 
-Receptionist can update and manage all the data it can be related to blood, doctor schedule, beds, accepting patients request 
+## Overview
+This platform is designed to streamline hospital and blood donation services by providing two separate portals: **Admin Portal** and **User Portal**. The system enables patients to book appointments, track bed availability, and request blood donations while allowing hospital staff to manage doctors, beds, and appointments efficiently.
 
-from user portal 
-1) we can send blood requests we will send that request to blood banks and individuals registered on our platform to donate blood 
-2) we can track Real Time data of beds availability updated by hospital
-3) we can directly book an appointment online from home so that we don't need to go hospital and take doctor appointment
+## Features
+### **Dashboard**
+**User Portal:**
+1. Login/Signup Page
+2. Profile Tab with a progress bar to complete the profile
+3. "Complete Your Profile" popup for user details like address, blood type, etc.
 
-Technology used:
-1) We have used MERN Stack for development to get complete javascript environment:-
+**Receptionist Portal:**
+1. Add Doctor
+2. Add Patients
+3. Manage Bed Booking Data
 
-	front end: React
-	Back end: Node.js, express.js
-	Database: MongoDB
+### **Appointment Booking System**
+**User Portal:**
+1. View nearest hospitals and doctors
+2. Check hospital ratings
+3. Select hospital, choose doctor, and pick available time slots
+4. Make payment and wait for confirmation
+5. Receive a digital blank report, which gets updated post-appointment
+6. Get a unique 6-digit code for hospital confirmation
 
-2) We have used FIGMA to get UI/UX of our project:- 
-https://www.figma.com/proto/YgO2V6gWGpkm0XAYSZrIJP/Untitled?node-id=1-2254&node-type=canvas&t=hZvfBEs5daYgg6N7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2566
+**Receptionist Portal:**
+1. Schedule daily doctor availability slots
+2. Accept online appointment requests
+3. Process all appointments through the app to prevent offline/online conflicts
 
-# Getting Started with Create React App
+**Backend Workflow:**
+1. All appointments are booked through the platform to prevent clashes
+2. Pending and confirmed booking requests are stored in an "Appointments" tab
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### **Emergency Blood Donation System**
+**User Portal:**
+1. Request blood by entering details like location and blood type
+2. Connect with blood banks, individual donors, and college initiatives
 
-## Available Scripts
+**Receptionist Portal (Blood Bank):**
+1. Receive notifications for blood requests in nearby locations
+2. Accept and process requests via the app
 
-In the project directory, you can run:
+**Individual Donors:**
+1. Receive emergency blood request notifications
+2. Earn unit blood certificates for future needs
 
-### `npm start`
+**Backend Process:**
+1. Blood banks honor unit certificates, ensuring donors can redeem blood when needed
+2. The platform facilitates transactions between blood banks and recipients, ensuring a profit margin while maintaining affordability
+3. Notifications are sent to registered donors for upcoming donation camps
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## **Technology Stack**
+- **Frontend:** React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **UI/UX Design:** Figma ([Figma Design Link](https://www.figma.com/proto/YgO2V6gWGpkm0XAYSZrIJP/Untitled?node-id=1-2254&node-type=canvas&t=hZvfBEs5daYgg6N7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2566))
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## **Admin & User Portal Overview**
+### **Admin Portal (Receptionist)**
+- Manage doctors, schedules, beds, and appointment requests
+- Handle blood donation requests and maintain real-time bed availability data
 
-### `npm test`
+### **User Portal**
+- Request blood donations (notified to blood banks and donors)
+- Track real-time bed availability
+- Book online doctor appointments from home
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## **Conclusion**
+This MERN stack-based platform improves healthcare efficiency by digitizing hospital operations and blood donation management, ensuring better accessibility and user convenience.
